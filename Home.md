@@ -14,3 +14,55 @@ Entsprechend der Zielstellung und um die Ausgangslage zu verbessern, muss ein br
 * Vorstellung von Klimaschutz- und Klimawandelanpassungsmaßnahmen mit jeweiliger geografischer Verortung (soweit möglich)
 * Bewertungs- und Kommentarfunktionen zu den Maßnahmen sowie die Protokollierung des Maßnahmenfortschritts
 Maßnahmenvorschläge können eingereicht, bewertet und anschließend mit kommunalen Vertretern diskutiert werden (analog zu dem Bürgerhaushalt oder trier-mitgestalten; eine Verknüpfung beider Partizipationsportale ist wünschenswert).
+
+# Herangehensweise
+Es wurden 5 Arbeitsfelder identifiziert, die miteinander verwoben sind und für den Erfolg des Projekts ausschlaggebend sind.
+## 1. Bestands- und Bedarfsanalyse
+In der Bestands- und Bedarfsanalyse werden die Grundlagen und Rahmenbedingungen für weitere Handlungsmöglichkeiten geschaffen
+### Ziel
+Identifizierung von Stakeholdern und deren Interessen
+### Zielgruppe
+Es sollten
+### Begründung
+
+### Erfolgsindikatoren
+
+## 2. Ideenworkshops und Konzeptionierung der Plattform
+
+### Ziel
+
+### Zielgruppe
+
+### Begründung
+
+### Erfolgsindikatoren
+
+## 3. Technische Umsetzung und Anlaufphase
+
+### Ziel
+
+### Zielgruppe
+
+### Begründung
+
+### Erfolgsindikatoren
+
+## 4. Inbetriebnahme und Pflege
+
+### Ziel
+
+### Zielgruppe
+
+### Begründung
+
+### Erfolgsindikatoren
+
+## 5. Marketing 
+
+### Ziel
+
+### Zielgruppe
+
+### Begründung
+
+### Erfolgsindikatoren
