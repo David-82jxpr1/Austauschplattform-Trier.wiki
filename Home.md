@@ -25,12 +25,14 @@ In Trier ist ein vergleichbares Portal bislang nicht bekannt bzw. in Einsatz. Ge
 1. exisitierende Portale ([trier.de](https://www.trier.de/Startseite/) und [trier-mitgestalten.de](https://www.trier-mitgestalten.de/)) der Stadtverwaltung nicht zur Vorhabensumsetzung nutzbar oder erweiterbar sind,
 2. seitens der Kommune Interesse an einer solchen Plattform besteht und
 3. sich bei einer Umsetzung auf die [Smart-City-Leitlinien](https://info.trier.de/bi/vo020.asp?VOLFDNR=12973) zu beziehen sind, in der sich festgelegte Ziele (und davon abgeleitete Handlungsfelder) mit den Zielen der Austauschplattform decken:
-3.1. Nachhaltige Stadt
-3.2. Innovative Wissenschaftsstadt
-3.3. partizipative und inklusive Stadt
-3.4. Vernetzte Stadt
+* Nachhaltige Stadt
+* Innovative Wissenschaftsstadt
+* partizipative und inklusive Stadt
+* Vernetzte Stadt
 
-Für die Schnittstelle zwischen (kommunalem) Klimaschutz und digitaler Teilhabe bzw. Vernetzung sind verschiedene Plattformen auf nationaler Ebene bekannt.
+Für die Schnittstelle zwischen (kommunalem) Klimaschutz und digitaler Teilhabe bzw. Vernetzung wurden verschiedene Projekte und Plattformen auf nationaler Ebene hinsichtlich ihrer Ansätze und Herangehensweisen sowie ihres Erfolgs und Erkenntnissen untersucht.
+Erkenntnisse:
+
 
 # Herangehensweise
 Es wurden 5 Arbeitsfelder identifiziert, die miteinander verwoben sind und für den Erfolg des Projekts ausschlaggebend sind.
