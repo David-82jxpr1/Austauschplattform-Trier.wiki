@@ -1,6 +1,6 @@
 # Projektvorstellung
 
-[Zeitplan](https://htmlpreview.github.io/?https://github.com/David-82jxpr1/Austauschplattform-Trier/blob/main/pygantt.html)
+[Zeitplan](https://htmlpreview.github.io/?https://github.com/David-82jxpr1/Austauschplattform-Trier/blob/main/Zeitplan.html)
 ## Ziele
 
 Die Stadtgesellschaft Trier muss in den Themen Umweltschutz, Klimawende, Mobilität und Nachhaltiges Leben die Kräfte aller Akteure und der Zivilgesellschaft zusammenführen, um aktiv dem Klimawandel entgegenzuwirken und die Stadt in allen Bereichen gegen seine Folgen resilient zu machen. 
